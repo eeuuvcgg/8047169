@@ -1,71 +1,50 @@
 {
-    "sites_count": 15,"sites_count": 15,"sites_count": 15,"sites_count": 15,
-    "壁纸": "https://api.likepoems.com/img/bing/","wallpaper": "https://api.likepoems.com/img/bing/","壁纸": "https://api.likepoems.com/img/bing/","wallpaper": "https://api.likepoems.com/img/bing/",
-    "logo": "https://ipa.viph99.cn/loog.jpg","logo": "https://ipa.viph99.cn/loog.jpg","logo": "https://ipa.viph99.cn/loog.jpg","logo": "https://ipa.viph99.cn/loog.jpg",
-    "homeLogo": "https://ipa.viph99.cn/loog.jpg","homeLogo": "https://ipa.viph99.cn/loog.jpg","homeLogo": "https://ipa.viph99.cn/loog.jpg","homeLogo": "https://ipa.viph99.cn/loog.jpg",
+     "sites_count": 15,
+    "wallpaper": "https://api.likepoems.com/img/bing/",
+    "logo": "https://ipa.viph99.cn/loog.jpg",
+    "homeLogo": "https://ipa.viph99.cn/loog.jpg",
     "warningText": "欢迎使用TVBox，祝您观影愉快",
-"warningText": "欢迎使用TVBox，祝您观影愉快","warningText": "欢迎使用TVBox，祝您观影愉快","warningText": "欢迎使用TVBox，祝您观影愉快",
-    "spider": "./yy/dongli-spider.jar","spider": "./yy/dongli-spider.jar","spider": "./yy/dongli-spider.jar","spider": "./yy/dongli-spider.jar",
-    “站点”：[“站点”：["sites": ["sites": [
+    "spider": "https://ipa.viph99.cn/json/接口/yy/dongli-spider.jar",
+    "sites": [
        
- 
-        {
-            "key": "cat_豆瓣","key": "cat_豆瓣","key": "cat_豆瓣","key": "cat_豆瓣",
-            "name": "📱豆瓣GTᶜᵃᵗ｜换线路""name": "📱豆瓣GTᶜᵃᵗ｜换线路""name": "📱豆瓣GTᶜᵃᵗ｜换线路",
-            “类型”：3，“type”：3，"类型": 3,"type": 3,
-            "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/js/豆瓣.js","api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/js/豆瓣.js","api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/js/豆瓣.js","api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/js/豆瓣.js",
-            "style": {"style": {"style": {"style": {
-                "类型": "矩形","type": "rect","类型": "矩形","type": "rect",
-                “比例”：1"比例": 1"ratio": 1
+  {
+            "key": "cat_豆瓣",
+            "name": "📱豆瓣ᶜᵃᵗ｜换线路",
+            "type": 3,
+            "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/js/豆瓣.js",
+            "style": {
+                "type": "rect",
+                "ratio": 1
             },
-            “可更改”：1“changeable”：1"可更改": 1"changeable": 1
-        },
-     
-    
-
-         {
-            "key": "Cat_91电视","key": "Cat_91电视","key": "Cat_91电视","key": "Cat_91电视",
-            "名称": "🚀 91电视ᶜᵃᵗ丨直播", "名称": "🚀 91电视ᶜᵃᵗ丨直播","name": "🚀 91电视ᶜᵃᵗ丨直播","name": "🚀 91电视ᶜᵃᵗ丨直播",
-            “类型”：3，“type”：3，"类型": 3,"type": 3,
-            "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/open/91live_zb.js","api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/open/91live_zb.js","api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/open/91live_zb.js","api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/open/91live_zb.js",
-            "可搜索": 1,"searchable": 1,"可搜索": 1,"searchable": 1,
-            "quickSearch": 0,"quickSearch": 0,"quickSearch": 0,"quickSearch": 0,
-            “可筛选”：1"可筛选": 1"filterable": 1
+            "changeable": 1
         },
       
-         {
-            "key": "py_枫叶.py","key": "py_枫叶.py","key": "py_枫叶.py","key": "py_枫叶.py",
-            "name": "📱枫叶ᵖʸ｜4K","name": "📱枫叶ᵖʸ｜4K",
-            "类型": 3,"type": 3,
-            "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/py/[4K]枫叶.py","api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/py/[4K]枫叶.py",
-            “可搜索”：1，"searchable": 1,
-            “可更改”：1，"changeable": 1,
-            "quickSearch": 1,"quickSearch": 1,
-            "filterable": 1,"filterable": 1,
-            "playerType": 2"playerType": 2
+     
+    
+ {
+            "key": "Cat_91电视",
+            "name": "🚀 91电视ᶜᵃᵗ丨直播",
+            "type": 3,
+            "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/open/91live_zb.js",
+            "searchable": 1,
+            "quickSearch": 0,
+            "filterable": 1
         },
-		 {
-            "key": "py_小鹿.py","key": "py_小鹿.py",
-            "name": "📱小鹿ᵖʸ｜4K","name": "📱小鹿ᵖʸ｜4K",
-            "类型": 3,"type": 3,
-            "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/py/小鹿4K.py","api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/py/小鹿4K.py",
-            “可搜索”：1，"searchable": 1,
-            “可更改”：1，"changeable": 1,
-            "quickSearch": 1,"quickSearch": 1,
-            "filterable": 1,"filterable": 1,
-            "playerType": 2"playerType": 2
-        },
-{
-            "key": "py_咕噜.py","key": "py_咕噜.py",
-            "name": "📱咕噜ᵖʸ｜4K","name": "📱咕噜ᵖʸ｜4K",
-            "类型": 3,"type": 3,
-            "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/py/[4K]咕噜.py","api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/py/[4K]咕噜.py",
-            “可搜索”：1，"searchable": 1,
+        
+      {
+            "key": "py_小鹿.py",
+            "name": "📱小鹿ᵖʸ｜APP",
+            "type": 3,
+            "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/py/小鹿4K.py",
+            "searchable": 1,
             "changeable": 1,
             "quickSearch": 1,
             "filterable": 1,
             "playerType": 2
         },
+       
+		
+
 {
             "key": "py_[4K]河豚.py",
             "name": "📱河豚ᵖʸ｜4K",
