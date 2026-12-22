@@ -30,7 +30,18 @@
             "quickSearch": 0,
             "filterable": 1
         },
-        
+
+		 {
+            "key": "py_看客.py",
+            "name": "📱看客ᵖʸ｜APP",
+            "type": 3,
+            "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt/py/看客.py",
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "playerType": 2
+        },
       {
             "key": "py_小鹿.py",
             "name": "📱小鹿ᵖʸ｜APP",
