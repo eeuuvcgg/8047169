@@ -1,5 +1,5 @@
 {
-     "sites_count": 15,
+    "sites_count": 15,
     "wallpaper": "https://api.likepoems.com/img/bing/",
     "logo": "https://ipa.viph99.cn/loog.jpg",
     "homeLogo": "https://ipa.viph99.cn/loog.jpg",
@@ -15,51 +15,51 @@
         "searchable": 1,
         "quickSearch": 1,
         "filterable": 1,
-        "可更改": 1,"changeable": 1,
-        "ext": """ext": ""
-      },},
-      {{
-        "key": "2048成人短剧18","key": "2048成人短剧18",
-        “名称”：“🦋[短剧]2048成人短剧｜🔞”"name": "🦋[短剧]2048成人短剧｜🔞",
-        "类型": 3,"type": 3,
-        "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt1/py/2048成人短剧18.py","api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt1/py/2048成人短剧18.py",
-        “可搜索”：1，"searchable": 1,
-        "quickSearch": 1,"quickSearch": 1,
-        "filterable": 1,"filterable": 1,
-        "ext": "","ext": "",
-        "分类": "福利""category": "福利"
-      },},
-      {{
-        "key": "橙果短剧18","key": "橙果短剧18",
-        “名称”：“🦋[短剧]橙果短剧｜🔞”"name": "🦋[短剧]橙果短剧｜🔞",
-        "类型": 3,"type": 3,
-        "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt1/py/橙果短剧18.py","api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt1/py/橙果短剧18.py",
-        “可搜索”：1，"searchable": 1,
-        "quickSearch": 1,"quickSearch": 1,
-        "filterable": 1,"filterable": 1,
-        "ext": "","ext": "",
-        "分类": "福利""category": "福利"
-      },},
-      {{
-        "key": "短剧one18","key": "短剧one18",
-        “名称”：“🦋[短剧]短剧one｜🔞”"name": "🦋[短剧]短剧one｜🔞",
-        "类型": 3,"type": 3,
-        "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt1/py/短剧one18.py","api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt1/py/短剧one18.py",
-        “可搜索”：1，"searchable": 1,
-        "quickSearch": 1,"quickSearch": 1,
-        "filterable": 1,"filterable": 1,
-        "ext": "","ext": "",
-        "分类": "福利""category": "福利"
-      },},
-      {{
-        "key": "红果黄剧18","key": "红果黄剧18",
-        “名称”：“🦋[短剧]红果黄剧｜🔞”"name": "🦋[短剧]红果黄剧｜🔞",
-        "类型": 3,"type": 3,
-        "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt1/py/红果黄剧18.py","api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt1/py/红果黄剧18.py",
-        “可搜索”：1，"searchable": 1,
-        "quickSearch": 1,"quickSearch": 1,
-        "filterable": 1,"filterable": 1,
-        "ext": "","ext": "",
+        "changeable": 1,
+        "ext": ""
+      },
+      {
+        "key": "2048成人短剧18",
+        "name": "🦋[短剧]2048成人短剧｜🔞",
+        "type": 3,
+        "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt1/py/2048成人短剧18.py",
+        "searchable": 1,
+        "quickSearch": 1,
+        "filterable": 1,
+        "ext": "",
+        "category": "福利"
+      },
+      {
+        "key": "橙果短剧18",
+        "name": "🦋[短剧]橙果短剧｜🔞",
+        "type": 3,
+        "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt1/py/橙果短剧18.py",
+        "searchable": 1,
+        "quickSearch": 1,
+        "filterable": 1,
+        "ext": "",
+        "category": "福利"
+      },
+      {
+        "key": "短剧one18",
+        "name": "🦋[短剧]短剧one｜🔞",
+        "type": 3,
+        "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt1/py/短剧one18.py",
+        "searchable": 1,
+        "quickSearch": 1,
+        "filterable": 1,
+        "ext": "",
+        "category": "福利"
+      },
+      {
+        "key": "红果黄剧18",
+        "name": "🦋[短剧]红果黄剧｜🔞",
+        "type": 3,
+        "api": "https://raw.githubusercontent.com/eeuuvcgg/8047169/refs/heads/main/txt1/py/红果黄剧18.py",
+        "searchable": 1,
+        "quickSearch": 1,
+        "filterable": 1,
+        "ext": "",
         "category": "福利"
       },
       {
@@ -5944,4 +5944,3 @@
       "static-mozai.4gtv.tv"
     ]
   }
-}
