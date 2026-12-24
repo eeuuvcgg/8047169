@@ -1,10 +1,10 @@
 {
     "sites_count": 15,
     "wallpaper": "https://api.likepoems.com/img/bing/",
-    "logo": "https://ipa.viph99.cn/loog.jpg",
-    "homeLogo": "https://ipa.viph99.cn/loog.jpg",
+    "logo": "",
+    "homeLogo": "g",
     "warningText": "欢迎使用TVBox，祝您观影愉快",
-    "spider": "https://ipa.viph99.cn/json/接口/yy/dongli-spider.jar",
+    "spider": "",
     "sites": [
       {
         "key": "zhubo_home",
